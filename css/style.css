@@ -38,6 +38,8 @@ nav a:hover{text-decoration:underline}
 .hero{display:grid;grid-template-columns:1.05fr 1fr;gap:56px;align-items:center;padding:56px 0 88px}
 .hero h1{font-size:clamp(2.5rem,5.4vw,4.4rem);font-weight:800}
 .hero p.lead{margin-top:22px;max-width:34em;color:var(--slate);font-size:1.18rem}
+.hero p.channels-line{margin-top:18px;max-width:34em;padding-left:16px;border-left:4px solid var(--signal)}
+.hero p.channels-line b{font-weight:500}
 .hero .cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:32px}
 
 .ledger{background:var(--panel);border:2px solid var(--ink);border-radius:14px;overflow:hidden}
@@ -59,6 +61,15 @@ section{padding:84px 0}
 .band{background:var(--panel);border-block:1px solid var(--mist)}
 h2{font-size:clamp(1.9rem,3.6vw,2.8rem);font-weight:800;max-width:18em}
 .intro{margin-top:16px;max-width:38em;color:var(--slate)}
+
+/* channels */
+.channels{margin-top:44px;display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:24px;align-items:stretch}
+.channel{background:var(--panel);border:1px solid var(--mist);border-radius:14px;padding:28px}
+.channel.core{border:2px solid var(--ink);box-shadow:6px 6px 0 var(--signal)}
+.channel .tag{display:inline-block;font-size:.82rem;font-weight:500;padding:3px 12px;border-radius:999px;background:var(--mist);color:var(--ink);margin-bottom:16px}
+.channel.core .tag{background:var(--signal);color:var(--on-signal)}
+.channel h3{font-size:1.6rem;font-weight:700}
+.channel p{margin-top:10px;color:var(--slate);max-width:28em}
 
 .features{margin-top:48px;display:grid;grid-template-columns:repeat(2,1fr);column-gap:64px}
 .feature{padding:26px 0;border-top:2px solid var(--ink)}
@@ -92,7 +103,7 @@ footer{padding:36px 0 48px;color:var(--slate);font-size:.92rem;display:flex;flex
 @media (max-width:900px){
   .hero,.split,.final{grid-template-columns:1fr}
   .hero{gap:40px;padding-bottom:56px}
-  .features,.feature.wide{grid-template-columns:1fr}
+  .features,.feature.wide,.channels{grid-template-columns:1fr}
   .steps{grid-template-columns:1fr 1fr;row-gap:36px}
   .steps li:nth-child(2)::after{display:none}
   .final{padding:36px 26px}

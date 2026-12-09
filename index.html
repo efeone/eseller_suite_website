@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>eSeller Suite – Amazon SP-API for ERPNext</title>
-<meta name="claude:search" content="Product website for eSeller Suite, an efeone product that connects Amazon's Selling Partner API (SP-API) with ERPNext. Visitors read about order sync, inventory, listings, fulfilment, returns and settlement reconciliation, and how the integration works. Looks like a clean software product landing page.">
+<title>eSeller Suite – Amazon, Flipkart and Shopify for ERPNext</title>
+<meta name="claude:search" content="Product website for eSeller Suite, an efeone product that connects Amazon's Selling Partner API (SP-API), Flipkart and Shopify with ERPNext. Amazon is the core integration. Visitors read about order sync, inventory, listings, fulfilment, returns and settlement reconciliation, and how the integration works. Looks like a clean software product landing page.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
@@ -18,17 +18,19 @@
       <a href="#features">Features</a>
       <a href="#how">How it works</a>
       <a href="#why">Why eSeller Suite</a>
-      <a class="btn" href="#contact">Book a demo</a>
+      <!-- <a href="#channels">Channels</a> -->
+      <a class="btn" href="https://efeone.com/contact.html" rel="noopener">Book a demo</a>
     </nav>
   </header>
 
   <main id="top">
     <div class="hero">
       <div>
-        <h1>Run your Amazon store from inside ERPNext.</h1>
+        <h1>Run your online store from inside ERPNext.</h1>
         <p class="lead">eSeller Suite connects Amazon's Selling Partner API (SP-API) to ERPNext. Orders, stock, shipments and payouts flow into the documents your team already uses, so nobody retypes anything.</p>
+        <p class="channels-line">Our Amazon integration is ready today. We can build the same integration for <b>Flipkart</b> and <b>Shopify</b>, so every sales channel feeds one set of books.</p>
         <div class="cta">
-          <a class="btn" href="#contact">Book a demo</a>
+          <a class="btn" href="https://efeone.com/contact.html" rel="noopener">Book a demo</a>
           <a class="btn ghost" href="#features">See the features</a>
         </div>
       </div>
@@ -39,7 +41,7 @@
         <div class="row"><div>Stock level changes<small>Receipt, sale or adjustment</small></div><div class="out">Quantity updated on Amazon<small>No manual listing edits</small></div></div>
         <div class="row"><div>Customer return<small>Refund issued</small></div><div class="out">Credit Note raised<small>Returned stock back in count</small></div></div>
         <div class="row"><div>Payout settled<small>Fees and reserves deducted</small></div><div class="out">Payment Entry reconciled<small>Fees booked to the right accounts</small></div></div>
-        <div class="ledger-note">Illustrative flow. Exact documents depend on how your company is set up.</div>
+        <div class="ledger-note">Illustrative flow, shown for Amazon. Flipkart and Shopify integrations follow the same pattern. Exact documents depend on how your company is set up.</div>
       </div>
     </div>
   </main>
@@ -47,20 +49,20 @@
 
 <section id="features" class="band">
   <div class="wrap">
-    <h2>Everything an Amazon seller needs, in one ERP</h2>
-    <p class="intro">Each feature replaces a spreadsheet, a copy-paste job or a trip to Seller Central.</p>
+    <h2>Everything an online seller needs, in one ERP</h2>
+    <p class="intro">Each feature replaces a spreadsheet, a copy-paste job or a trip to a seller dashboard.</p>
     <div class="features">
       <div class="feature wide">
         <div><h3>Order sync</h3></div>
-        <p>Amazon orders arrive in ERPNext as Sales Orders within minutes. Customers, addresses, items and taxes are filled in for you, and status changes on Amazon update the order in ERPNext.</p>
+        <p>Amazon orders arrive in ERPNext as Sales Orders within minutes. Customers, addresses, items and taxes are filled in for you, and status changes on Amazon update the order in ERPNext. The same flow can be set up for Flipkart and Shopify.</p>
       </div>
       <div class="feature"><h3>Inventory sync</h3><p>Stock from your ERPNext warehouses is pushed to Amazon, so you stop overselling and stop updating quantities by hand.</p></div>
-      <div class="feature"><h3>Listings and catalogue</h3><p>Map ERPNext items to Amazon SKUs and ASINs once. Keep prices and product details consistent between both systems.</p></div>
+      <div class="feature"><h3>Listings and catalogue</h3><p>Map ERPNext items to channel SKUs once, including Amazon ASINs. Keep prices and product details consistent between systems.</p></div>
       <div class="feature"><h3>Fulfilment</h3><p>Handle orders you ship yourself and orders fulfilled by Amazon, with delivery notes and shipment status tracked in one place.</p></div>
       <div class="feature"><h3>Returns and refunds</h3><p>Customer returns and refunds are recorded against the original order, with credit notes and stock adjustments created for you.</p></div>
-      <div class="feature"><h3>Invoicing and tax</h3><p>Generate sales invoices from Amazon orders with the tax setup your accountant already uses.</p></div>
-      <div class="feature"><h3>Settlement reconciliation</h3><p>Match each Amazon payout against its orders, fees and refunds, so your books agree with your bank.</p></div>
-      <div class="feature"><h3>Reports and dashboards</h3><p>See sales, stock and fees by SKU, marketplace and period, using the ERPNext reports your team knows.</p></div>
+      <div class="feature"><h3>Invoicing and tax</h3><p>Generate sales invoices from channel orders with the tax setup your accountant already uses.</p></div>
+      <div class="feature"><h3>Settlement reconciliation</h3><p>Match each payout against its orders, fees and refunds, so your books agree with your bank.</p></div>
+      <div class="feature"><h3>Reports and dashboards</h3><p>See sales, stock and fees by SKU, channel and period, using the ERPNext reports your team knows.</p></div>
       <div class="feature"><h3>Sync log and alerts</h3><p>Every sync is recorded. If an order or listing fails, you see what failed and why, and can retry it.</p></div>
     </div>
   </div>
@@ -70,8 +72,8 @@
   <div class="wrap">
     <h2>Set up once, then it runs</h2>
     <ol class="steps">
-      <li><h3>Connect Amazon</h3><p>Authorise eSeller Suite on your seller account through SP-API.</p></li>
-      <li><h3>Map your catalogue</h3><p>Link Amazon SKUs to ERPNext items and choose warehouses.</p></li>
+      <li><h3>Connect your channel</h3><p>Authorise eSeller Suite on your Amazon seller account through SP-API. Flipkart and Shopify stores connect the same way through their own APIs.</p></li>
+      <li><h3>Map your catalogue</h3><p>Link channel SKUs to ERPNext items and choose warehouses.</p></li>
       <li><h3>Choose your rules</h3><p>Set customers, taxes, accounts and how often to sync.</p></li>
       <li><h3>Go live</h3><p>Orders, stock and payouts start moving on their own.</p></li>
     </ol>
@@ -82,9 +84,10 @@
   <div class="wrap split">
     <div>
       <h2>Fewer manual steps, cleaner books</h2>
-      <p class="intro">Built by efeone, an ERPNext implementation team, for sellers who want Amazon sales to be part of their accounts instead of a separate job.</p>
+      <p class="intro">Built by efeone, an ERPNext implementation team, for sellers who want online sales to be part of their accounts instead of a separate job.</p>
     </div>
     <ul class="checks">
+      <li><b>One ERP for every channel</b><span>Amazon is ready today, and we can add Flipkart and Shopify, so all your sales, stock and payouts land in the same ERPNext.</span></li>
       <li><b>One source of truth</b><span>Sales, stock and accounts live in ERPNext, not in three tools.</span></li>
       <li><b>Less data entry</b><span>Orders, deliveries, returns and payouts create their own documents.</span></li>
       <li><b>Fewer stock-outs and oversells</b><span>Amazon always sees the quantity your warehouse actually has.</span></li>
@@ -94,16 +97,40 @@
   </div>
 </section>
 
+<section id="channels">
+  <div class="wrap">
+    <h2>Sell on more than one channel</h2>
+    <p class="intro">Our Amazon integration is ready to use today. We can build the same integration for Flipkart and Shopify, so your other stores can feed the same ERPNext.</p>
+    <div class="channels">
+      <article class="channel core">
+        <!-- <span class="tag">Available now</span> -->
+        <h3>Amazon</h3>
+        <p>Ready to use: order, inventory, listing, fulfilment, returns and settlement sync through SP-API.</p>
+      </article>
+      <article class="channel">
+        <!-- <span class="tag">Built on request</span> -->
+        <h3>Flipkart</h3>
+        <p>We can build the same integration for Flipkart, bringing its orders, stock and returns into the same ERPNext documents.</p>
+      </article>
+      <article class="channel">
+        <!-- <span class="tag">Built on request</span> -->
+        <h3>Shopify</h3>
+        <p>We can build the same integration for Shopify, syncing your store's orders, products and inventory with ERPNext.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
 <section id="contact">
   <div class="wrap">
     <div class="final">
       <div>
-        <h2>See eSeller Suite with your own Amazon data</h2>
-        <p>Tell the efeone team how you sell today and we will show you how it would work in your ERPNext.</p>
+        <h2>See eSeller Suite with your own data</h2>
+        <p>Tell the efeone team which channels you sell on, whether Amazon, Flipkart, Shopify or all three, and we will show you how it would work in your ERPNext.</p>
       </div>
-      <a class="btn" href="https://efeone.com" rel="noopener">Contact efeone</a>
+      <a class="btn" href="https://efeone.com/contact.html" rel="noopener">Contact efeone</a>
     </div>
-    <footer><span>eSeller Suite is a product of efeone Pvt. Ltd.</span><span>Amazon and Selling Partner API are trademarks of Amazon.com, Inc.</span></footer>
+    <footer><span>eSeller Suite is a product of efeone Pvt. Ltd.</span><span>Amazon, Selling Partner API, Flipkart and Shopify are trademarks of their respective owners.</span></footer>
   </div>
 </section>
 
